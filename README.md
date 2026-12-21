@@ -8,6 +8,7 @@ I study **hydroclimatic whiplash**: abrupt transition between drought and flood.
 
 - [**dfaa-whiplash**](https://github.com/amankumar-hydro/dfaa-whiplash): detect drought–flood abrupt alternation in any daily precipitation series or grid. SWAP index, drought and flood spells, drought-to-flood and flood-to-drought events, abruptness. Tested against the original code of Kumar & Arya (2025).
 
+- [**reservoir-whiplash**](https://github.com/amankumar-hydro/reservoir-whiplash) *(work in progress)*: how reservoir operating rules (standard operation, hedging, flood cushions) cope with drought–flood whiplash. A daily mass-balance model driven by DFAA events in 122 years of IMD rainfall.
 More code will follow as the papers it supports are published.
 
 ### Tools
