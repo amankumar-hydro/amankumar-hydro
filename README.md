@@ -10,7 +10,7 @@ I study **hydroclimatic whiplash**: abrupt transition between drought and flood.
 
 - [**reservoir-whiplash**](https://github.com/amankumar-hydro/reservoir-whiplash) *(work in progress)*: how reservoir operating rules (standard operation, hedging, flood cushions) cope with drought–flood whiplash. A daily mass-balance model driven by DFAA events in 122 years of IMD rainfall.
 
-- More code will follow as the papers it supports are published.
+More code will follow as the papers it supports are published.
 
 ### Tools
 
